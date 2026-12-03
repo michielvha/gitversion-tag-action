@@ -27,6 +27,6 @@ jobs:
     if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
     permissions:
       contents: write
-    uses: vhco-pro/gh-release-workflow/.github/workflows/gh-release.yml@a0355fabfd5cca178536362c6960f001efc046da # v0.1.2
+    uses: vhco-pro/gh-release-workflow/.github/workflows/gh-release.yml@5ca87e6ae766bd0f1f992e3e64e1df69b69b5801 # v0.1.3
     with:
       dry-run: ${{ github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.dry-run) }}
