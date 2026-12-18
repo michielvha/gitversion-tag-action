@@ -134,7 +134,7 @@ runs:
     uses: gittools/actions/gitversion/setup@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
     with:
       # renovate: datasource=nuget depName=GitVersion.Tool versioning=nuget
-      versionSpec: '6.8.0'
+      versionSpec: '7.0.2'
   - name: Determine Version
     id: gitversion
     uses: gittools/actions/gitversion/execute@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
